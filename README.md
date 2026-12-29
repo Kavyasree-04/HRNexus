@@ -1,0 +1,2 @@
+# HRNexus
+mcp-rag-assistant
