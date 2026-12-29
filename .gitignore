@@ -1,41 +1,127 @@
-# Secrets and local environment
+
+# ==========================================
+# HRNexus - Secrets and environment files
+# ==========================================
 .env
 .env.*
 !.env.example
 **/.env
 **/.env.*
 !**/.env.example
+.envrc
+.pypirc
 
+# ==========================================
 # Python
+# ==========================================
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
+.Python
 .pytest_cache/
 .mypy_cache/
+.dmypy.json
+dmypy.json
 .ruff_cache/
+.pyre/
+.pytype/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache/
+.hypothesis/
+.cover/
+.coverage.xml
+*.egg
+*.egg-info/
+.installed.cfg
+MANIFEST
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+.pybuilder/
+target/
+pip-log.txt
+pip-delete-this-directory.txt
+*.manifest
+*.spec
 .venv/
 venv/
-.coverage
-htmlcov/
+env/
+ENV/
+env.bak/
+venv.bak/
+conda-meta/
+.pdm-python
+.pdm-build/
+.pixi/
+__pypackages__/
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+.spyderproject/
+.spyproject/
+.ropeproject/
+cython_debug/
+tempCodeRunnerFile.py
 
-# Node
+# ==========================================
+# Node.js / Frontend
+# ==========================================
 node_modules/
 dist/
 .vite/
 npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
 
+# ==========================================
 # Editors and operating systems
+# ==========================================
 .vscode/*
 !.vscode/extensions.json
 .idea/
 .DS_Store
 Thumbs.db
 
+# ==========================================
 # Local uploads, databases, and generated data
+# ==========================================
 storage/
 uploads/
 data/
 *.sqlite3
 *.db
 
-# Docker
+# ==========================================
+# Logs and services
+# ==========================================
 *.log
+*.pid
+*.rdb
+*.aof
+celerybeat-schedule*
+celerybeat.pid
+instance/
+.webassets-cache/
+.scrapy/
+docs/_build/
+.tox/
+.nox/
+marimo/_static/
+marimo/_lsp/
+__marimo__/
+.streamlit/secrets.toml

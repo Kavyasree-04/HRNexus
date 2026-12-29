@@ -1,33 +1,54 @@
-# MCP + RAG AI Assistant
 
-A starting-point monorepo for a document-aware AI assistant that combines:
-- React + Vite + TypeScript frontend
-- Python + FastAPI backend
-- PostgreSQL with pgvector
-- Retrieval-Augmented Generation (RAG)
-- A separate Python MCP server
-- Gemini API integration (to be configured later)
+# HRNexus
 
-## Project status
+An AI-powered HR knowledge assistant built using Retrieval-Augmented Generation (RAG) and Model Context Protocol (MCP).
+
+## Technology Stack
+
+- Frontend: React + Vite + TypeScript
+- Backend: Python + FastAPI
+- Database: PostgreSQL with pgvector
+- AI integration: Gemini API
+- Knowledge retrieval: Retrieval-Augmented Generation (RAG)
+- Tool integration: Model Context Protocol (MCP)
+
+## Project Status
 
 This repository contains the initial project structure and starter documentation.
-Application features, dependencies, database migrations, and provider integrations
-will be implemented phase by phase.
 
-## Repository layout
+Application features, dependencies, database migrations, and provider integrations will be implemented phase by phase.
 
-- `frontend/` — browser application
+## Repository Structure
+
+- `frontend/` — Browser application
 - `backend/` — API, authentication, document processing, and RAG orchestration
 - `mcp-server/` — MCP tools, resources, prompts, and server entry point
-- `docs/` — architecture and development contracts
-- `tests/` — cross-component tests
+- `docs/` — Architecture and development documentation
+- `tests/` — Integration and end-to-end tests
 
-## Local setup
+## Local Setup
 
-See [docs/setup-guide.md](docs/setup-guide.md). Do not commit `.env` files, API keys,
-database passwords, or other secrets.
+See [docs/setup-guide.md](docs/setup-guide.md) for setup instructions.
 
-## Team workflow
+Environment variables should be configured using the provided `.env.example` files.
 
-Use separate feature branches (for example, `frontend` and `backend`) and merge
-changes into `main` through reviewed pull requests.
+Never commit actual `.env` files, API keys, database passwords, or other secrets.
+
+## Team Collaboration
+
+Use separate feature branches for frontend and backend development.
+
+- `main` — Stable, integrated project
+- `frontend` — Frontend development
+- `backend` — Backend development
+
+Merge changes into `main` through reviewed pull requests.
+
+## Project Goals
+
+1. Build an HR knowledge assistant.
+2. Support document upload and extraction.
+3. Generate embeddings and store them in PostgreSQL with pgvector.
+4. Retrieve relevant document content for user questions.
+5. Generate grounded responses using Gemini.
+6. Expose selected capabilities through MCP tools.
