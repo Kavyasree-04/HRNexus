@@ -1,0 +1,4 @@
+# Docker Compose will be configured during the database phase.
+# Keep this file as a placeholder until PostgreSQL + pgvector image/version,
+# credentials, volumes, and health checks are agreed.
+services: {}

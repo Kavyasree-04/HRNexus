@@ -1,0 +1,14 @@
+# Initial dependency plan; pin versions after compatibility testing.
+fastapi
+uvicorn[standard]
+pydantic-settings
+sqlalchemy
+psycopg[binary]
+pgvector
+python-multipart
+pymupdf
+python-docx
+google-genai
+mcp
+pytest
+httpx

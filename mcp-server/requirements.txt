@@ -1,0 +1,4 @@
+# Initial dependency plan; pin versions after compatibility testing.
+mcp
+pydantic
+pytest
